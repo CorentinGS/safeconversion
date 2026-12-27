@@ -53,7 +53,7 @@ This library is licensed under the MIT License. See the [LICENSE](./LICENSE) fil
 
 ## Contributing
 
-Contributions are welcome! Please open an issue or submit a pull request.
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
 
 ## Acknowledgements
 
